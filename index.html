@@ -142,10 +142,6 @@
   .stage.light { background: #fff; box-shadow: inset 0 0 0 1px var(--hair); }
   .stage.dark { background: #161514; }
   .stage.natural img { width: min(100%, 700px); }
-  .stage.need { border: 2px dashed color-mix(in srgb, var(--soft) 50%, transparent); flex-direction: column; gap: 14px; text-align: center; padding: 24px; }
-  .stage.need b { font-size: 22px; letter-spacing: -0.02em; line-height: 1.3; }
-  .stage.need ol { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-  .stage.need li { padding: 6px 14px; border-radius: 999px; background: var(--card); font-size: 14.5px; line-height: 1.5; }
   .stage.dia { background: var(--card); box-shadow: inset 0 0 0 1px var(--hair); flex-direction: column; align-items: stretch; gap: clamp(16px, 2.6cqw, 28px); padding: clamp(20px, 4cqw, 44px); }
   .vfoot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: start; margin-top: 12px; min-height: 48px; }
   .scap { color: var(--soft); font-size: 14.5px; line-height: 1.6; padding-top: 2px; }
@@ -279,7 +275,7 @@
     .vnav { order: -1; justify-content: space-between; }
     .stage { height: 62cqw; }
     .stage.dia > :not(.dt) { flex: none; }
-    .stage.dia, .stage.need { height: auto; min-height: 62cqw; padding: 20px 16px; }
+    .stage.dia { height: auto; min-height: 62cqw; padding: 20px 16px; }
     .zones { flex-direction: column; flex: none; gap: 4px; }
     .zone { flex: none; flex-direction: row; justify-content: space-between; padding: 9px 12px; }
     .trow { grid-template-columns: minmax(0, 1fr); gap: 4px; }
@@ -369,7 +365,9 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="투시도 · 서원초·중·고가 모두 도보권인 학군 한가운데 입지"><div class="stage"><img src="projects/01-seowon/exterior-1.jpg" alt="투시도" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/01-seowon/interior-1">독서 라운지</li><li data-src="projects/01-seowon/interior-2">스토리 플레이그라운드</li><li data-src="projects/01-seowon/interior-3">영유아·육아 지원실</li></ol></div></div>
+                <div class="slide" data-step="내부" data-cap="독서 라운지 70㎡ · 벽 속 읽기 자리와 긴 책상, 21시까지 여는 저녁 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/01-seowon/interior-1.jpg" alt="독서 라운지 70㎡ 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="스토리 플레이그라운드 200㎡ · 필로티 아래, 책 모양 계단과 이야기 집 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/01-seowon/interior-2.jpg" alt="스토리 플레이그라운드 200㎡ 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="영유아·육아 지원실 40㎡ · 낮은 놀이 매트와 보호자가 앉는 자리 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/01-seowon/interior-3.jpg" alt="영유아·육아 지원실 40㎡ 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-slots hidden><ol><li data-src="projects/01-seowon/plan-1">1층 평면 위 공간 구성</li></ol></div>
                 <div class="slide" data-step="공간 구성" data-cap="면적 비율대로 그린 구성도 · 읽기, 체험, 표현 순으로 묶고 아이가 자라면 영유아실에서 라운지·텃밭·플레이그라운드로 옮겨 갑니다"><div class="stage dia"><p class="dt">1층 실내외 다섯 곳, 약 500㎡</p><div class="zones"><div class="fill zone" style="--w:70;background:var(--z1)"><b>독서 라운지</b><span>70㎡</span></div><div class="fill zone" style="--w:160;background:var(--z2)"><b>어린이 텃밭</b><span>160㎡</span></div><div class="fill zone" style="--w:200;background:var(--z3)"><b>스토리 플레이그라운드</b><span>200㎡</span></div><div class="fill zone" style="--w:40;background:var(--z4)"><b>영유아·육아 지원실</b><span>40㎡</span></div><div class="fill zone" style="--w:30;background:var(--z5)"><b>커뮤니티 홀</b><span>30㎡</span></div></div></div></div>
                 <div class="slide" data-step="시간대별 운영" data-cap="돌봄이 끝나고 부모가 올 때까지의 1~3시간을 단지 라운지가 맡고, 공간마다 운영 주체를 정했습니다"><div class="stage dia"><p class="dt">18시에 닫히는 돌봄, 19~20시에 오는 부모</p><div class="tl"><div class="trow"><span>서원초 돌봄교실</span><div class="tt"><i class="from" style="--l:0.00%;--w:28.57%">~17시</i></div></div><div class="trow"><span>다함께돌봄센터</span><div class="tt"><i class="from" style="--l:0.00%;--w:42.86%">~18시</i></div></div><div class="trow"><span>맞벌이 부모 귀가</span><div class="tt"><i class="mark" style="--l:57.14%;--w:14.29%">19~20시</i></div></div><div class="trow"><span>단지 라운지</span><div class="tt"><i class="hot from" style="--l:0.00%;--w:85.71%">~21시</i></div></div><div class="trow"><span></span><div class="ticks"><span style="--l:0.00%">15시</span><span style="--l:14.29%">16시</span><span style="--l:28.57%">17시</span><span style="--l:42.86%">18시</span><span style="--l:57.14%">19시</span><span style="--l:71.43%">20시</span><span style="--l:85.71%">21시</span><span style="--l:100.00%">22시</span></div></div></div><div class="cells"><div class="cell"><small>라운지</small><b>커뮤니티 매니저</b></div><div class="cell"><small>영유아실</small><b>육아종합지원센터 MOU 강사</b></div><div class="cell"><small>텃밭·행사</small><b>입주자 자치회</b></div></div></div></div>
@@ -405,7 +403,8 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="투시도 · 신혼부부 특화주택 22세대"><div class="stage"><img src="projects/02-seongbok/exterior-1.jpg" alt="투시도" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/02-seongbok/interior-1">어린이집으로 쓸 때</li><li data-src="projects/02-seongbok/interior-2">방과후 교육실로 쓸 때</li></ol></div></div>
+                <div class="slide" data-step="내부" data-cap="0~4세 어린이집으로 쓸 때 · 놀이 매트와 낮은 가구 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/02-seongbok/interior-1.jpg" alt="0~4세 어린이집으로 쓸 때 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="초등 방과후 교육실로 쓸 때 · 같은 방에 모둠 책상과 모종 선반 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/02-seongbok/interior-2.jpg" alt="초등 방과후 교육실로 쓸 때 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-slots hidden><ol><li data-src="projects/02-seongbok/plan-1">특화공간 평면 위 공간 구성</li></ol></div>
                 <div class="slide" data-step="공간 구성" data-cap="같은 자리의 쓰임을 아이 나이에 맞춰 바꾸는 가변 계획입니다"><div class="stage dia"><p class="dt">140㎡ 한 공간을 아이 나이에 따라 3단계로</p><div class="cells arrows"><div class="cell"><small>0~4세</small><b>어린이집</b><span>정원 24명</span></div><div class="cell"><small>초등 1~3학년</small><b>방과후 교육실</b><span>정원 25명</span></div><div class="cell"><small>초등 고학년</small><b>학년 간 멘토링</b></div></div><div class="cells"><div class="cell"><small>옥외·옥상</small><b>생태공간 약 400㎡와 옥상 온실</b><span>방과후 교육실에서 배운 것을 직접 기르는 활동으로 잇습니다</span></div></div></div></div>
                 <div class="slide" data-step="시간대별 운영" data-cap="사계절 프로그램을 짜고 주민협동조합이 운영하는 구조를 함께 설계했습니다"><div class="stage dia"><p class="dt">맞벌이 퇴근 시간까지 여는 어린이집</p><div class="tl"><div class="trow"><span>어린이집</span><div class="tt"><i class="hot" style="--l:3.57%;--w:85.71%">07:30~19:30</i></div></div><div class="trow"><span></span><div class="ticks"><span style="--l:0.00%">7시</span><span style="--l:14.29%">9시</span><span style="--l:28.57%">11시</span><span style="--l:42.86%">13시</span><span style="--l:57.14%">15시</span><span style="--l:71.43%">17시</span><span style="--l:85.71%">19시</span><span style="--l:100.00%">21시</span></div></div></div><div class="cells"><div class="cell"><small>프로그램</small><b>사계절 프로그램</b></div><div class="cell"><small>운영 주체</small><b>주민협동조합</b></div></div></div></div>
@@ -422,8 +421,8 @@
             </div>
           </dialog>
         </article>
-        <article class="card" id="p03" style="--r:1.5">
-          <div class="thumb dia" data-src="projects/03-starbucks/exterior-1" data-alt="스타벅스 단독매장 컨셉 외관"><div class="flc"><div><small>처음 안</small><div class="fill fl"><b>2층</b><span>50~60평</span></div><div class="fill fl"><b>1층</b><span>50~60평</span></div></div><span class="arr" aria-hidden="true">→</span><div><small>조정한 안</small><div class="fill fl one"><b>단층</b><span>약 100평</span></div></div></div></div>
+        <article class="card" id="p03" style="--r:1.7778">
+          <div class="thumb"><img src="projects/03-starbucks/exterior-1.jpg" alt="수지구 단독매장 컨셉 렌더" loading="lazy" decoding="async"></div>
           <div class="cbody">
             <p class="meta num">상업 · 입점 검토 · 약 400평 부지 · 2026.10–진행 중</p>
             <h3><button type="button" class="open" data-dialog="d03"><span class="no">03</span>수지구 스타벅스 단독매장 입점 제안 검토</button></h3>
@@ -437,8 +436,9 @@
             <div class="viewer">
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
-                <div class="slide" data-step="외관" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/03-starbucks/exterior-1">컨셉 외관</li></ol></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/03-starbucks/interior-1">주문 바와 베이커리 진열</li><li data-src="projects/03-starbucks/interior-2">좌석 배치</li></ol></div></div>
+                <div class="slide" data-step="외관" data-cap="단층 약 100평 미니멀 유리안 · 숲과 대비되는 수평 지붕 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/03-starbucks/exterior-1.jpg" alt="단층 약 100평 미니멀 유리안 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="주문 바와 베이커리 진열 · 안쪽 벽을 따라 한 줄로 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/03-starbucks/interior-1.jpg" alt="주문 바와 베이커리 진열 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="좌석 배치 · 창가를 따라 숲을 보는 자리 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/03-starbucks/interior-2.jpg" alt="좌석 배치 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-slots hidden><ol><li data-src="projects/03-starbucks/plan-1">단층안 평면 위 공간 구성</li></ol></div>
                 <div class="slide" data-step="공간 구성" data-cap="베이커리 운영에 필요한 면적을 따져 층을 나누지 않는 단층안으로 바꿔 검토했습니다"><div class="stage dia"><p class="dt">2층안을 단층 약 100평안으로</p><div class="flc"><div><small>처음 안</small><div class="fill fl"><b>2층</b><span>50~60평</span></div><div class="fill fl"><b>1층</b><span>50~60평</span></div></div><span class="arr" aria-hidden="true">→</span><div><small>조정한 안</small><div class="fill fl one"><b>단층</b><span>약 100평</span></div></div></div></div></div>
                 <div class="slide" data-step="공간 구성" data-cap="2차 미팅에서 기존 사례가 있는 오두막 형식을 제안받아 방향을 좁혔습니다"><div class="stage dia"><p class="dt">숲속 카페, 성격이 다른 4안 비교</p><div class="cells"><div class="cell"><small>2안</small><b>미니멀 유리안</b><span>숲과 대비되는 방향</span></div><div class="cell"><small>1안</small><b>오두막안</b><span>숲에 녹아드는 방향</span></div><div class="cell"><small>1안</small><b>국내 매장 사례</b><span>운영 중인 매장 참고</span></div></div></div></div>
@@ -473,7 +473,8 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="조감도 (직접 제작)"><div class="stage"><img src="projects/04-artplaza/exterior-1.jpg" alt="조감도 (직접 제작)" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/04-artplaza/interior-1">2층 전시·체험 공간</li><li data-src="projects/04-artplaza/interior-2">레지던스와 공유 작업공간</li></ol></div></div>
+                <div class="slide" data-step="내부" data-cap="2층 전시·체험 공간 · 전시벽 뒤로 체험 탁자 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/04-artplaza/interior-1.jpg" alt="2층 전시·체험 공간 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="3층 공유 작업공간 · 레지던스 문 앞마다 작은 작업 칸 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/04-artplaza/interior-2.jpg" alt="3층 공유 작업공간 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-cap="1층 평면 · 전시·체험, 상업, 공유 휴식, 주차"><div class="stage light"><img src="projects/04-artplaza/plan-1.jpg" alt="1층 평면 · 전시·체험, 상업, 공유 휴식, 주차" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-cap="2층 평면 · 전시·체험, 공연, 공유 휴식"><div class="stage light"><img src="projects/04-artplaza/plan-2.jpg" alt="2층 평면 · 전시·체험, 공연, 공유 휴식" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-cap="3층 평면 · 레지던스와 공유 작업공간"><div class="stage light"><img src="projects/04-artplaza/plan-3.jpg" alt="3층 평면 · 레지던스와 공유 작업공간" loading="lazy" decoding="async"></div></div>
@@ -508,7 +509,7 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="참고 이미지"><div class="stage"><img src="projects/05-geumsan/exterior-1.jpg" alt="참고 이미지" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/05-geumsan/interior-1">66㎡ 세대 거실·주방</li></ol></div></div>
+                <div class="slide" data-step="내부" data-cap="66㎡ 세대 · 거실과 주방을 한 공간으로 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/05-geumsan/interior-1.jpg" alt="66㎡ 세대 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-cap="건설사업 배치도(안)"><div class="stage light"><img src="projects/05-geumsan/plan-1.jpg" alt="건설사업 배치도(안)" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="이용자와 평형" data-cap="1인 가구가 많다는 통계만으로 소형을 넣지 않고, 실제로 비어 있는 평형을 확인해 66㎡ 중심의 66세대를 제안했습니다"><div class="stage dia"><p class="dt">소형은 둘 중 한 집이 비어 있었습니다</p><div class="bars"><div class="br"><span>소형(31㎡ 미만) 공가율</span><div class="bt"><i style="--w:50.1%"></i></div><b>50.1%</b></div><div class="br"><span>중형(51㎡ 이상) 공가율</span><div class="bt"><i class="low" style="--w:12.4%"></i></div><b>12.4%</b></div></div><div class="cells"><div class="cell"><small>신혼부부</small><b>24세대</b></div><div class="cell"><small>청년</small><b>42세대</b></div><div class="cell"><small>중심 평형</small><b>66㎡</b></div></div></div></div>
               </div>
@@ -542,7 +543,8 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="투시도 · 저층부 상가와 주거 타워"><div class="stage"><img src="projects/06-pungdeokcheon/exterior-1.jpg" alt="투시도" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="이미지가 준비되면 이 자리에 들어갑니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/06-pungdeokcheon/interior-1">1층 상가</li><li data-src="projects/06-pungdeokcheon/interior-2">주거 로비와 공용공간</li></ol></div></div>
+                <div class="slide" data-step="내부" data-cap="1층 상가 · 식료품점이 들어온 예시 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/06-pungdeokcheon/interior-1.jpg" alt="1층 상가 컨셉 렌더" loading="lazy" decoding="async"></div></div>
+                <div class="slide" data-step="내부" data-cap="주거 로비 · 우편함과 기다리는 자리 ·&nbsp;컨셉&nbsp;렌더"><div class="stage"><img src="projects/06-pungdeokcheon/interior-2.jpg" alt="주거 로비 컨셉 렌더" loading="lazy" decoding="async"></div></div>
                 <div class="slide" data-step="공간 구성" data-slots hidden><ol><li data-src="projects/06-pungdeokcheon/plan-1">평면 위 공간 구성</li></ol></div>
                 <div class="slide" data-step="공간 구성" data-cap="LH 기준에 맞춘 설계 개선 검토를 지원했습니다"><div class="stage dia"><p class="dt">아래는 상가, 위는 주거 92세대</p><div class="cells big"><div class="cell"><small>지상</small><b>22층</b><span>지하 4층</span></div><div class="cell"><small>주거</small><b>92세대</b></div><div class="cell"><small>연면적</small><b>14,305㎡</b></div></div></div></div>
               </div>
@@ -607,7 +609,7 @@
               <div class="chips" role="group" aria-label="보기 순서"></div>
               <div class="track" tabindex="0" role="group" aria-label="프로젝트 이미지">
                 <div class="slide" data-step="외관" data-cap="더 테라스47"><div class="stage"><img src="projects/08-terrace47/exterior-1.jpg" alt="더 테라스47" loading="lazy" decoding="async"></div></div>
-                <div class="slide" data-step="내부" data-cap="지어진 건물이라 렌더 대신 사진이 들어갈 자리입니다" data-slots><div class="stage need"><b>이미지 필요</b><ol><li data-src="projects/08-terrace47/interior-1">세대 내부</li><li data-src="projects/08-terrace47/interior-2">테라스</li></ol></div></div>
+                <div class="slide" data-step="내부" data-slots hidden><ol><li data-src="projects/08-terrace47/interior-1">세대 내부</li><li data-src="projects/08-terrace47/interior-2">테라스</li></ol></div>
                 <div class="slide" data-step="준공과 운영" data-cap="도면과 다르게 시공된 구간을 준공 전에 찾아 고치고, 입주 뒤에는 실제 쓰임과 민원을 매달 정리합니다"><div class="stage dia"><p class="dt">지은 뒤에도 공간을 챙깁니다</p><div class="cells big"><div class="cell"><small>준공 전</small><b>주 2회</b><span>마감 품질 점검</span></div><div class="cell"><small>보수 근거</small><b>약 3배</b><span>입주 후에 고치면 드는 비용</span></div><div class="cell"><small>운영</small><b>63세대</b><span>민원·시설 기록을 월간 리포트로</span></div></div></div></div>
               </div>
               <div class="vfoot"><p class="scap" aria-live="polite"></p><div class="vnav"><button type="button" class="prev" aria-label="이전">←</button><span class="count num"></span><button type="button" class="next" aria-label="다음">→</button></div></div>
@@ -731,7 +733,7 @@
   // 확장자를 바꿔 가며 찾아, 있는 첫 파일의 주소를 돌려준다
   const find = async (base) => { for (const e of EXT) { const src = await load(base + '.' + e); if (src) return src; } return null; };
 
-  // "이미지 필요" 자리: projects 폴더에 파일이 있으면 그 자리에 바로 들어간다
+  // 숨겨 둔 자리(data-slots): projects 폴더에 파일이 있으면 그 자리에 바로 들어간다
   async function fillSlots(viewer) {
     if (viewer.dataset.filled) return;
     viewer.dataset.filled = '1';
@@ -822,17 +824,6 @@
     e.preventDefault();
     document.getElementById(b.dataset.dialog).openViewer();
   }));
-
-  // 외관 이미지가 아직 없는 카드: 파일이 생기면 도식 대신 이미지를 보여 준다
-  document.querySelectorAll('.thumb[data-src]').forEach(async (t) => {
-    const src = await find(t.dataset.src);
-    if (!src) return;
-    const img = new Image();
-    img.src = src;
-    img.alt = t.dataset.alt;
-    t.classList.remove('dia');
-    t.replaceChildren(img);
-  });
 
   const copy = document.querySelector('.copy');
   copy.addEventListener('click', async () => {
